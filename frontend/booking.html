@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policies & Booking | DriveEase Rentals</title>
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">DriveEase Rentals</a>
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Fleet & Packages</a>
+            <a class="nav-link active" href="booking.html">Policies & Booking</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <div class="row g-5">
+        <!-- Rental Policies -->
+        <div class="col-md-5">
+            <h3>Rental Policies</h3>
+            <ul class="list-group list-group-flush mt-3">
+                <li class="list-group-item"><strong>Driver Age:</strong> Minimum 21 years old with a valid driving license.</li>
+                <li class="list-group-item"><strong>Security Deposit:</strong> Refundable deposit required upon vehicle pickup.</li>
+                <li class="list-group-item"><strong>Fuel Policy:</strong> Full-to-full fuel policy applies to all rentals.</li>
+                <li class="list-group-item"><strong>Late Returns:</strong> Grace period of 1 hour; hourly late fees apply afterward.</li>
+                <li class="list-group-item"><strong>Cancellation:</strong> Free cancellation up to 24 hours before pickup.</li>
+            </ul>
+        </div>
+
+        <!-- Booking Inquiry Form -->
+        <div class="col-md-7">
+            <div class="card shadow-sm p-4">
+                <h3 class="mb-3">Booking Inquiry Form</h3>
+                <form onsubmit="event.preventDefault(); alert('Booking inquiry submitted! Our team will contact you shortly.');">
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" required placeholder="e.g., Ali Raza">
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" required placeholder="0300-1234567">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">CNIC / License No.</label>
+                            <input type="text" class="form-control" required placeholder="42101-XXXXXXX-X">
+                        </div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Select Vehicle</label>
+                            <select class="form-select" required>
+                                <option value="">Choose a car...</option>
+                                <option>Toyota Corolla (PKR 6,500/day)</option>
+                                <option>Honda Civic (PKR 8,500/day)</option>
+                                <option>Suzuki Alto (PKR 3,500/day)</option>
+                                <option>Kia Sportage (PKR 12,000/day)</option>
+                                <option>Toyota Fortuner (PKR 18,000/day)</option>
+                                <option>Hyundai Elantra (PKR 8,000/day)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Number of Rental Days</label>
+                            <input type="number" class="form-control" min="1" max="60" value="1" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
