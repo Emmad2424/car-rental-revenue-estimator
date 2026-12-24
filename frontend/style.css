@@ -110,3 +110,27 @@ body {
     object-fit: cover;
     display: block;
 }
+
+.package-card {
+    position: relative;
+    height: 100%;
+    border: 2px solid transparent;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.package-card:hover,
+.package-card:focus-within {
+    border-color: #0d6efd;
+    transform: translateY(-5px);
+}
+
+.package-card h4 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.package-card h4 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
