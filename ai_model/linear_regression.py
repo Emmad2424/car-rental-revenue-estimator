@@ -18,6 +18,7 @@ ON Rentals.CarID = Cars.CarID
 
 cursor.execute(query)
 records = cursor.fetchall()
+print("Records fetched:", records)
 
 # Convert records into DataFrame
 df = pd.DataFrame(
@@ -29,7 +30,8 @@ df = df.astype(float)
 
 
 if df.empty:
-    print("No rental records found.")
+    print("No rental records found. Please add rental records first.")
+    exit()
 else:
     print("Rental Dataset:")
     print(df)
